@@ -64,7 +64,7 @@ export default function Introduction() {
               ))}
             </ul>
             <a
-              href="#curriculum"
+              href="#catalogue"
               className="group mt-8 inline-flex items-center gap-2 font-semibold text-royal hover:text-royal-dark"
             >
               See the curriculum

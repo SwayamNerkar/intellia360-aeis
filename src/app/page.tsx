@@ -5,7 +5,7 @@ import VideoShowcase from '@/components/sections/VideoShowcase';
 import Introduction from '@/components/sections/Introduction';
 import WhatIsAEIS from '@/components/sections/WhatIsAEIS';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
-import Curriculum from '@/components/sections/Curriculum';
+import LevelsCatalogue from '@/components/sections/LevelsCatalogue';
 import LearningJourney from '@/components/sections/LearningJourney';
 import TargetStudents from '@/components/sections/TargetStudents';
 import ParentBenefits from '@/components/sections/ParentBenefits';
@@ -22,7 +22,7 @@ export default function Home() {
         <Introduction />
         <WhatIsAEIS />
         <WhyChooseUs />
-        <Curriculum />
+        <LevelsCatalogue />
         <LearningJourney />
         <TargetStudents />
         <ParentBenefits />
