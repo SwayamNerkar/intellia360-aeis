@@ -25,7 +25,7 @@ export default function LearnLayout({ children }: { children: React.ReactNode })
               <LayoutGrid size={16} /> <span className="hidden sm:inline">Catalogue</span>
             </Link>
             <Link
-              href="/#curriculum"
+              href="/#catalogue"
               className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line px-3.5 text-sm font-semibold text-ink transition-colors hover:border-royal hover:text-royal"
             >
               <ArrowLeft size={16} /> <span className="hidden sm:inline">Back to site</span>

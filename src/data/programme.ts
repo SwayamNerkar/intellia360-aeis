@@ -242,9 +242,9 @@ export const faqs = [
 ] as const;
 
 export const footerProgrammeLinks = [
-  { label: 'English Preparation', href: '#curriculum' },
-  { label: 'Mathematics Preparation', href: '#curriculum' },
-  { label: 'Reasoning Skills', href: '#curriculum' },
+  { label: 'English Preparation', href: '#catalogue' },
+  { label: 'Mathematics Preparation', href: '#catalogue' },
+  { label: 'Reasoning Skills', href: '#catalogue' },
   { label: 'Primary AEIS Preparation', href: '#aeis' },
   { label: 'Secondary AEIS Preparation', href: '#aeis' },
 ] as const;

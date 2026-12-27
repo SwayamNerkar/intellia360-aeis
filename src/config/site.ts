@@ -35,7 +35,7 @@ export const siteConfig = {
 export const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'Programme', href: '#programme' },
-  { label: 'Curriculum', href: '#curriculum' },
+  { label: 'Catalogue', href: '#catalogue' },
   { label: 'Practice', href: '/learn' },
   { label: 'About Us', href: '#about' },
   { label: 'Contact', href: '#contact' },
